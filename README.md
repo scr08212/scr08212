@@ -22,7 +22,7 @@ ARCore 카메라 위치 정보를 활용해 스마트폰의 3D 이동 궤적을 
 
 ---
 
-### [Network Programming](https://github.com/scr08212/Network-Programming)
+### [TCP/UDP 통신 프로그램](https://github.com/scr08212/Network-Programming)
 
 2024 · 네트워크 프로그래밍 수업 과제 · `C++17` / `WinSock2`
 
