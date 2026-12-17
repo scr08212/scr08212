@@ -47,5 +47,5 @@ ARCore 카메라 위치 정보를 활용해 스마트폰의 3D 이동 궤적을 
 ## Certifications
 
 AWS Certified Solutions Architect – Associate · 2026.07  
-정보처리기사 · 2026.06
+정보처리기사 · 2026.06   
 네트워크관리사 2급 · 2026.12
